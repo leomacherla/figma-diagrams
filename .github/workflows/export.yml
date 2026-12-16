@@ -30,6 +30,7 @@ jobs:
           FIGMA_TOKEN: ${{ secrets.FIGMA_TOKEN }}
           FIGMA_FILE_KEY: sOE7QiGpOCmLCGcE1Z6LZR
           FIGMA_PAGE_ID: "0:1"
+          SCALE: "3"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
